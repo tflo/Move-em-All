@@ -4,6 +4,14 @@ To see all commits, including all alpha changes, [*go here*](https://github.com/
 
 ## Releases
 
+#### 2.4.1 (2026-10-10)
+
+- toc: Add 12.1.5 compatibility flag; remove old flags.
+- toc: Add compatibility flag for Forever beta (16001).
+    - This is experimental, as I haven’t purchased beta access.
+    - If you notice minor glitches in Forever (for example, the occasional Lua error when doing a specific thing), please report them at the [Issue tracker](https://github.com/tflo/Move-em-All/issues).
+    - If you experience major issues (for example, Lua errors immediately upon login), please disable Move 'em All and report them to the [Issue tracker](https://github.com/tflo/Move-em-All/issues).
+
 #### 2.4 (2026-09-27)
 
 - Add the account bank from [Warband Bank Distance Inhibitor](https://www.wowhead.com/spell=460905/warband-bank-distance-inhibitor) as valid transfer target.
