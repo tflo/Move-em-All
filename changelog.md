@@ -4,6 +4,10 @@ To see all commits, including all alpha changes, [*go here*](https://github.com/
 
 ## Releases
 
+#### 2.4.2 (2026-12-02)
+
+- toc: add compatibility flag for 12.1.7.
+
 #### 2.4.1 (2026-10-10)
 
 - toc: Add 12.1.5 compatibility flag; remove old flags.
