@@ -4,6 +4,10 @@ To see all commits, including all alpha changes, [*go here*](https://github.com/
 
 ## Releases
 
+#### 2.4.3 (2026-12-17)
+
+- Add `CharacterBanker` (67) as valid target. It seems this one is used for all Forever banks, except Orgrimmar and Stormwind. Should fix [issue 1](https://github.com/tflo/Move-em-All/issues/1); thanks to @firecroll for reporting.
+
 #### 2.4.2 (2026-12-02)
 
 - toc: add compatibility flag for 12.1.7.

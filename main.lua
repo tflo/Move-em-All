@@ -88,6 +88,8 @@ local PIMF_MERCHANT = Enum.PlayerInteractionType.Merchant -- 5
 local PIMF_TRADE = Enum.PlayerInteractionType.TradePartner -- 1
 -- The NPC spawned by the Warband Bank Distance Inhibitor spell
 local PIMF_ACCOUNTBANK = Enum.PlayerInteractionType.AccountBanker -- 68
+-- Most banks in Forever; Orgrimmar and Stormwind are 8
+local PIMF_CHARACTERBANK = Enum.PlayerInteractionType.CharacterBanker -- 67
 
 local valid_targets = {
 	[PIMF_BANK] = true, -- Bank
@@ -96,6 +98,7 @@ local valid_targets = {
 	[PIMF_MERCHANT] = true, -- Merchant
 	[PIMF_TRADE] = true, -- Trade
 	[PIMF_ACCOUNTBANK] = true, -- Warband Bank Distance Inhibitor
+	[PIMF_CHARACTERBANK] = true, -- Many Forever banks
 }
 
 local function safe_to_run()
